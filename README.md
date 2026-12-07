@@ -132,7 +132,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Parnia Fazeli](https://github.com/Parniafazeli)
 - [Moein Ajamein](https://github.com/MoeinAjamein) THANK U JADI ❤️💻
 - [Anna Soleiti](https://github.com/annasoleiti)
-- [Mohammad-Javad-Hojaji](github.com/Mohammad-Javad-Hojaji)
+- [Mohammad-Javad-Hojaji](https://github.com/Mohammad-Javad-Hojaji)
 - [Saeid Vazifeh](https://github.com/vazifehsaeid-star)//
 - [AlirezaMansury](https://github.com/alirezamansury-cf) :zap: :zap: :zap:
 - [MuttonTheLast](https://github.com/MuttonTheLast) :computer: :sheep:
@@ -348,7 +348,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Mousa Pashaee](https://github.com/mousa-1983)
 - [Niloofar Asoubar](https://github.com/Nilysa)
 - [mohammad mojaver](https://github.com/mohammadDeveloperr)
-- [Hossein Hardani](github.com/HosseinHardani/)
+- [Hossein Hardani](https://github.com/HosseinHardani/)
 - [Mahdi Peydai](https://github.com/MahdiPeydai)
 - [Radman](https://github.com/radman17)👽
 - [Mahdi Baha 💻](https://github.com/mahdibaham)
